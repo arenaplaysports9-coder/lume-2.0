@@ -1,0 +1,11 @@
+Lume 2.0 é o aplicativo Android da LLTV Brasil, feito para ser simples de usar, com botões grandes:
+
+• Conversar com a Lume (abre o site no navegador do app)
+• Compartilhar minha tela, com permissão do Android e botão Parar sempre visível
+• Enviar foto/arquivo
+• Abrir a Roku TV na rede local
+• Navegador completo: barra de endereço para qualquer site, voltar/avançar/recarregar e favoritos rápidos da LLTV (Web TV, Notícias, Painel, Estúdio e Despachante)
+
+O compartilhamento de tela envia quadros leves (JPEG) para um servidor configurado pelo próprio usuário: o código de sessão é digitado no aplicativo (botão "Configurar código da tela", aceita colar o link inteiro) e fica guardado só no aparelho — nenhum segredo vai embutido no aplicativo. Sem limite de uso e sem anúncios.
+
+Código aberto (licença MIT), sem bibliotecas de terceiros: só Android/Java puro.

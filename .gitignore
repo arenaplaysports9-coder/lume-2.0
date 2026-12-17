@@ -1,0 +1,9 @@
+# Ferramentas e artefatos locais — nunca publicar
+jdk/
+sdk/
+build/
+*.apk
+*.apk.idsig
+debug.keystore
+*.keystore
+local.properties

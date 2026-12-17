@@ -1,0 +1,1 @@
+Versão 1.0.2: código de sessão da tela agora é configurado pelo usuário no app (nada embutido), projeto aberto para o F-Droid.
